@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "652261900687",
+    "project_id": "psychological-test-9b0c8",
+    "storage_bucket": "psychological-test-9b0c8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652261900687:android:6a4aabb2ef9a9085720bfa",
+        "android_client_info": {
+          "package_name": "com.example.mental_health_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwAMqRGs0jdeGc-M0cjdtJrj2UpsJwc_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
